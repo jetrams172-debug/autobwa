@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: "export",          // 👈 important: static export
   images: {
+    unoptimized: true,       // 👈 needed for GitHub Pages
     remotePatterns: [
       {
         protocol: "https",
@@ -17,7 +19,7 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: "https",
-        hostname: "in.jbl.com", // 👈 added for the JBL image
+        hostname: "in.jbl.com",
       },
     ],
   },
